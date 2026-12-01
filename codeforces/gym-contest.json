@@ -28319,5 +28319,15 @@
     "phase": "FINISHED",
     "contestUrl": "https://codeforces.com/gym/106864",
     "standingsUrl": "https://codeforces.com/gym/106864/standings"
+  },
+  {
+    "type": "codeforces/gym/icpc",
+    "name": "Интернет-олимпиады, Сезон 2026-2027, Четвертая командная олимпиада",
+    "duration": 18000,
+    "participantNumber": 0,
+    "id": 106869,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106869",
+    "standingsUrl": "https://codeforces.com/gym/106869/standings"
   }
 ]
