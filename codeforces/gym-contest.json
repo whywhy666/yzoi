@@ -28536,6 +28536,16 @@
   },
   {
     "type": "codeforces/gym/icpc",
+    "name": "SanSi Cup 2026 Final",
+    "duration": 14400,
+    "participantNumber": 0,
+    "id": 106913,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106913",
+    "standingsUrl": "https://codeforces.com/gym/106913/standings"
+  },
+  {
+    "type": "codeforces/gym/icpc",
     "name": "The 21-st Beihang University Collegiate Programming Contest (BCPC 2026) - Final",
     "startTime": 1797732000,
     "duration": 14400,
@@ -28555,5 +28565,65 @@
     "phase": "FINISHED",
     "contestUrl": "https://codeforces.com/gym/106914",
     "standingsUrl": "https://codeforces.com/gym/106914/standings"
+  },
+  {
+    "type": "codeforces/gym/ioi",
+    "name": "Школьный этап ВcОШ по информатике (программирование) 9-11 класс 2026 (2 группа регионов)",
+    "duration": 7200,
+    "participantNumber": 0,
+    "id": 106919,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106919",
+    "standingsUrl": "https://codeforces.com/gym/106919/standings"
+  },
+  {
+    "type": "codeforces/gym/ioi",
+    "name": "Школьный этап ВcОШ по информатике (программирование) 9-11 класс 2026 (1 группа регионов)",
+    "duration": 7200,
+    "participantNumber": 0,
+    "id": 106918,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106918",
+    "standingsUrl": "https://codeforces.com/gym/106918/standings"
+  },
+  {
+    "type": "codeforces/gym/ioi",
+    "name": "Школьный этап ВcОШ по информатике (программирование) 9-11 класс 2026 (4 группа регионов)",
+    "duration": 7200,
+    "participantNumber": 0,
+    "id": 106921,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106921",
+    "standingsUrl": "https://codeforces.com/gym/106921/standings"
+  },
+  {
+    "type": "codeforces/gym/ioi",
+    "name": "Школьный этап ВcОШ по информатике (программирование) 9-11 класс 2026 (3 группа регионов)",
+    "duration": 7200,
+    "participantNumber": 0,
+    "id": 106920,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106920",
+    "standingsUrl": "https://codeforces.com/gym/106920/standings"
+  },
+  {
+    "type": "codeforces/gym/icpc",
+    "name": "2026 ICPC Indian Kanpur Regionals",
+    "duration": 18000,
+    "participantNumber": 0,
+    "id": 106923,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106923",
+    "standingsUrl": "https://codeforces.com/gym/106923/standings"
+  },
+  {
+    "type": "codeforces/gym/ioi",
+    "name": "Муниципальный этап ВсОШ по информатике (программирование), Москва, 2026",
+    "duration": 10800,
+    "participantNumber": 0,
+    "id": 106922,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106922",
+    "standingsUrl": "https://codeforces.com/gym/106922/standings"
   }
 ]
