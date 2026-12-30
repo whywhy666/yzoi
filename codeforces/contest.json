@@ -1,6 +1,17 @@
 [
   {
     "type": "codeforces/cf",
+    "name": "Good Bye 2026",
+    "startTime": 1798554900,
+    "duration": 10800,
+    "participantNumber": 0,
+    "id": 2301,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/contest/2301",
+    "standingsUrl": "https://codeforces.com/contest/2301/standings"
+  },
+  {
+    "type": "codeforces/cf",
     "name": "Codeforces Round 1144 (Div. 2)",
     "startTime": 1798296300,
     "duration": 7200,
@@ -119,17 +130,6 @@
     "phase": "FINISHED",
     "contestUrl": "https://codeforces.com/contest/2282",
     "standingsUrl": "https://codeforces.com/contest/2282/standings"
-  },
-  {
-    "type": "codeforces/ioi",
-    "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
-    "startTime": 1796727600,
-    "duration": 1209600,
-    "participantNumber": 0,
-    "id": 2291,
-    "phase": "FINISHED",
-    "contestUrl": "https://codeforces.com/contest/2291",
-    "standingsUrl": "https://codeforces.com/contest/2291/standings"
   },
   {
     "type": "codeforces/cf",

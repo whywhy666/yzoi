@@ -6,6 +6,166 @@
   "submissions": [
     {
       "type": "codeforces",
+      "id": 404022943,
+      "creationTime": 1798556438,
+      "language": "C++23 (GCC 14-64, msys2)",
+      "verdict": "OK",
+      "author": {
+        "members": [
+          "tourist"
+        ],
+        "participantType": "CONTESTANT",
+        "participantTime": 1798554900
+      },
+      "problem": {
+        "type": "codeforces",
+        "id": "2301F",
+        "name": "Prefix Pandemonium",
+        "rating": 2200,
+        "tags": [
+          "combinatorics",
+          "dp",
+          "math"
+        ],
+        "problemUrl": "https://codeforces.com/contest/2301/problem/F"
+      },
+      "submissionUrl": "https://codeforces.com/contest/2301/submission/404022943"
+    },
+    {
+      "type": "codeforces",
+      "id": 404016644,
+      "creationTime": 1798555968,
+      "language": "C++23 (GCC 14-64, msys2)",
+      "verdict": "OK",
+      "author": {
+        "members": [
+          "tourist"
+        ],
+        "participantType": "CONTESTANT",
+        "participantTime": 1798554900
+      },
+      "problem": {
+        "type": "codeforces",
+        "id": "2301E",
+        "name": "Mooclear War",
+        "rating": 1600,
+        "tags": [
+          "graphs",
+          "shortest paths"
+        ],
+        "problemUrl": "https://codeforces.com/contest/2301/problem/E"
+      },
+      "submissionUrl": "https://codeforces.com/contest/2301/submission/404016644"
+    },
+    {
+      "type": "codeforces",
+      "id": 404010578,
+      "creationTime": 1798555579,
+      "language": "C++23 (GCC 14-64, msys2)",
+      "verdict": "OK",
+      "author": {
+        "members": [
+          "tourist"
+        ],
+        "participantType": "CONTESTANT",
+        "participantTime": 1798554900
+      },
+      "problem": {
+        "type": "codeforces",
+        "id": "2301D",
+        "name": "Blackboards",
+        "rating": 1200,
+        "tags": [
+          "brute force",
+          "math",
+          "sortings"
+        ],
+        "problemUrl": "https://codeforces.com/contest/2301/problem/D"
+      },
+      "submissionUrl": "https://codeforces.com/contest/2301/submission/404010578"
+    },
+    {
+      "type": "codeforces",
+      "id": 404003044,
+      "creationTime": 1798555138,
+      "language": "C++23 (GCC 14-64, msys2)",
+      "verdict": "OK",
+      "author": {
+        "members": [
+          "tourist"
+        ],
+        "participantType": "CONTESTANT",
+        "participantTime": 1798554900
+      },
+      "problem": {
+        "type": "codeforces",
+        "id": "2301C",
+        "name": "Learning Bitwise Operations",
+        "rating": 1300,
+        "tags": [
+          "binary search",
+          "bitmasks",
+          "divide and conquer"
+        ],
+        "problemUrl": "https://codeforces.com/contest/2301/problem/C"
+      },
+      "submissionUrl": "https://codeforces.com/contest/2301/submission/404003044"
+    },
+    {
+      "type": "codeforces",
+      "id": 404001480,
+      "creationTime": 1798555039,
+      "language": "C++23 (GCC 14-64, msys2)",
+      "verdict": "OK",
+      "author": {
+        "members": [
+          "tourist"
+        ],
+        "participantType": "CONTESTANT",
+        "participantTime": 1798554900
+      },
+      "problem": {
+        "type": "codeforces",
+        "id": "2301B",
+        "name": "Eating Contest",
+        "rating": 800,
+        "tags": [
+          "games"
+        ],
+        "problemUrl": "https://codeforces.com/contest/2301/problem/B"
+      },
+      "submissionUrl": "https://codeforces.com/contest/2301/submission/404001480"
+    },
+    {
+      "type": "codeforces",
+      "id": 404001084,
+      "creationTime": 1798554971,
+      "language": "C++23 (GCC 14-64, msys2)",
+      "verdict": "OK",
+      "author": {
+        "members": [
+          "tourist"
+        ],
+        "participantType": "CONTESTANT",
+        "participantTime": 1798554900
+      },
+      "problem": {
+        "type": "codeforces",
+        "id": "2301A",
+        "name": "Deletion Game",
+        "rating": 800,
+        "tags": [
+          "2-sat",
+          "brute force",
+          "greedy",
+          "sortings"
+        ],
+        "problemUrl": "https://codeforces.com/contest/2301/problem/A"
+      },
+      "submissionUrl": "https://codeforces.com/contest/2301/submission/404001084"
+    },
+    {
+      "type": "codeforces",
       "id": 401152398,
       "creationTime": 1796616241,
       "language": "Kotlin 2.2",
@@ -148178,7 +148338,7 @@
   ],
   "codeforces": {
     "rank": "legendary grandmaster",
-    "rating": 3408,
+    "rating": 3160,
     "maxRank": "tourist",
     "maxRating": 4009
   }
