@@ -1,64 +1,9 @@
 {
   "version": "0.1.16",
-  "updateTime": 1798595089,
+  "updateTime": 1798680469,
   "history": {
-    "user": [
-      {
-        "name": "tourist",
-        "newSubmissions": [
-          {
-            "platform": "codeforces",
-            "id": 404022943,
-            "pid": "2301F",
-            "name": "Prefix Pandemonium",
-            "verdict": "OK",
-            "creationTime": 1798556438
-          },
-          {
-            "platform": "codeforces",
-            "id": 404016644,
-            "pid": "2301E",
-            "name": "Mooclear War",
-            "verdict": "OK",
-            "creationTime": 1798555968
-          },
-          {
-            "platform": "codeforces",
-            "id": 404010578,
-            "pid": "2301D",
-            "name": "Blackboards",
-            "verdict": "OK",
-            "creationTime": 1798555579
-          },
-          {
-            "platform": "codeforces",
-            "id": 404003044,
-            "pid": "2301C",
-            "name": "Learning Bitwise Operations",
-            "verdict": "OK",
-            "creationTime": 1798555138
-          },
-          {
-            "platform": "codeforces",
-            "id": 404001480,
-            "pid": "2301B",
-            "name": "Eating Contest",
-            "verdict": "OK",
-            "creationTime": 1798555039
-          },
-          {
-            "platform": "codeforces",
-            "id": 404001084,
-            "pid": "2301A",
-            "name": "Deletion Game",
-            "verdict": "OK",
-            "creationTime": 1798554971
-          }
-        ],
-        "newContests": []
-      }
-    ],
+    "user": [],
     "contest": []
   },
-  "ref": "9d1f6465fb875d93a3e29a26f28bfdd3cd483bbb"
+  "ref": "9e5e19f9730fc745edac11bcfd17f8655612f0b6"
 }
