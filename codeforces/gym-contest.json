@@ -28659,6 +28659,16 @@
     "standingsUrl": "https://codeforces.com/gym/106927/standings"
   },
   {
+    "type": "codeforces/gym/ioi",
+    "name": "Bangladesh Olympiad in Informatics Practice Round 5",
+    "duration": 14400,
+    "participantNumber": 0,
+    "id": 106931,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106931",
+    "standingsUrl": "https://codeforces.com/gym/106931/standings"
+  },
+  {
     "type": "codeforces/gym/icpc",
     "name": "2026 ICPC Indian Mathura Regionals",
     "duration": 18000,
